@@ -2938,3 +2938,8 @@ select * from (
   where t.updated > to_date('2022-01-01','yyyy-mm-dd')
 ) t1 where t1.c = 1
 ```
+
+### 补零
+```sql
+LPAD(字段或值, 总长度, '0')
+```
