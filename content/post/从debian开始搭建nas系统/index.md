@@ -657,3 +657,8 @@ spec:
         command: [ "/bin/bash", "-c", "--" ]
         args: [ "/caddy/run.sh" ] # sh脚本
 ```
+
+3. pod卡在Terminated状态
+```
+kubectl delete pod <PODNAME> --grace-period=0 --force --namespace <NAMESPACE>
+```
